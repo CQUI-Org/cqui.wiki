@@ -1,6 +1,7 @@
 ##Foreword
 
 There is no pedigree necessary to contribute, all good work is accepted, given it falls under the scope of the project and is well written/commented. No special permission is required to submit a PR for review, and all accepted work is given the proper and fair credit it deserves. I wish you the best of luck in your modding adventures and cannot wait to see what you may contribute
+
 -chaorace
 
 # Creating a fork
