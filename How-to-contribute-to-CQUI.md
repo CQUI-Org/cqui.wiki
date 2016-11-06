@@ -8,7 +8,7 @@ There is no pedigree necessary to contribute, all good work is accepted, given i
 
 Only trusted contributors and admins may push changes directly to the repo, all other contributors must first push their changes to their own forks before they can be merged upstream. On Github, forking a project creates an identical copy owned by the forking user. Any project on Github can be forked by pressing the "Fork" button on the project page. Once the forking process completes, you will be presented with the project page for your new fork. While this fork may look identical to the main project, it is actually your own personal copy and as such you have full rights to make any and all changes you please. It is in this fork that you can submit the changes that you would like to make to CQUI.
 
-Now that you have your own fork to work with, use the clone link from the fork's project page to create a local copy you can work with! Just commit your changes to the fork until you're ready to submit them. Note: While some basic Git knowledge is expected of contributors, there's nothing wrong with learning as you go. For those new to using Git, you may want to use a graphical tool like [SourceTree](https://www.sourcetreeapp.com/) to help smooth out the process
+Now that you have your own fork to work with, use the clone link from the fork's project page to create a local copy! Just commit your changes to the fork until you're ready to submit them. Note: While some basic Git knowledge is expected of contributors, there's nothing wrong with learning as you go. For those new to using Git, you may want to use a graphical tool like [SourceTree](https://www.sourcetreeapp.com/) to help smooth out the process
 
 # Civ VI modding: the crash course
 
