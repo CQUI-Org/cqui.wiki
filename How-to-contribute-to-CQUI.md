@@ -33,14 +33,7 @@ Once you're satisfied with your changes, it's time to submit them! But first a f
 * PRs should have a single purpose. A given PR should be dedicated to tackling a single problem. Avoid bundling multiple new additions or features into a single PR when possible, especially when they do not have much to do with one another. This rule applies less to bugfix PRs: so long as the PR is specifically for bugfixes, the bugs in question do not need to be directly related.
 * Each individual commit should have a purpose. Mistakes are unavoidable, it's true, but make the best possible use of existing tools, like the --ammend flag, to avoid creating pointless clutter in your fork. PRs that fail to keep a clean history risk being squashed [like so](https://github.com/chaorace/cqui/pull/24).
 * Test your changes thoroughly! There _is_ a review process before PRs are merged, which includes testing, but bugs can and do slip through. As the committer, you are the first line of defense in combating bugs. If that's not enough incentive, a bug-free PR will always get merged faster than one with outstanding issues. Vetting bugs before submitting a PR is an excellent way to expedite the merging process!
-* While there is no concrete style guideline, there are certain conventions that should be observed to keep the code clean. 
-  * New functions, events, and members that have been added to the base files should have a CQUI_ prefix. Example:
-
-    `function CQUI_BuildImprovement (unit, improvementHash: number)`
-  * While extensive comments aren't necessary, additions and changes to the base files should be accompanied by some form of labeling describing the change and its purpose
-  * While it is not strictly necessary to localize your own additions, great care should be taken to preserve existing localization wherever possible. Localized text is most often found in XML files and looks like this:
-
-    `String="LOC_TREE_OPTIONS"`
+* There _is_ an overarching [style guideline](https://github.com/chaorace/cqui/wiki/Style-Guideline). Any commits that fail to adhere to the guidelines will need to be revised before they can be accepted into the main repo!
 
 # Submitting a pull request
 
